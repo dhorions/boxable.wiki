@@ -10,7 +10,7 @@ This is only initial documentation for boxable project which will grow from basi
 * [How to set A4 Landscape?](https://github.com/dhorions/boxable/wiki/Documentation#landscape-a4)
 * [How to set A4 Portrait?](https://github.com/dhorions/boxable/wiki/Documentation#portrait-a4)
 * [How to get table height dynamically?](https://github.com/dhorions/boxable/wiki/Documentation#how-to-get-table-height-dynamically)
-* 
+* [Retrieving current table page](https://github.com/dhorions/boxable/wiki/Documentation#retrieving-current-table-page)
 
 ## Creating text,image,table with boxable
 
@@ -229,6 +229,19 @@ float newYPosition = table.draw();
 
 How I can get current page if my table is on multiple pages?
 If table is displayed on multiple pages the current page can be obtained with table.getCurrentPage(). Something like :
+```java
+[...]
+// did we change the page?
+if (table.getCurrentPage() != page) {
+    cos.close();
+    page = table.getCurrentPage();
+    cos = new PDPageContentStream(document, page, true, true);
+}
+```
+
+## Retrieving current table page
+If table is displayed on multiple pages the *current page* can be obtained with `table.getCurrentPage()`.
+Something like :
 ```java
 [...]
 // did we change the page?
