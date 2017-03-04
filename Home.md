@@ -32,7 +32,7 @@ contentStream.moveTextPositionByAmount(50, 700);
 contentStream.drawString("Document title");
 contentStream.endText();
 ```
-Also it is pretty easy to write some text inside PDF Document with PDStreamUtils.write(final PDPageContentStream stream, final String text, final PDFont font, final float fontSize, final float x, final float y, final Color color) method where :
+Also it is pretty easy to write some text inside PDF Document with ''PDStreamUtils.write(final PDPageContentStream stream, final String text, final PDFont font, final float fontSize, final float x, final float y, final Color color)'' method where :
 * text - The text which will be displayed.
 * font - The font of the text
 * fontSize - The font size of the text
@@ -40,7 +40,7 @@ Also it is pretty easy to write some text inside PDF Document with PDStreamUtils
 * y - Start Y coordinate for text.
 * color - Color of the text
 
-Maybe it is better to put that in some context, for example, writing document title
+Maybe it is better to put that in some context, here is second example how to write document title with method mention above.
 ```java
 [...]
 private PDPageContentStream cos;
