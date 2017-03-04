@@ -3,7 +3,7 @@ Welcome to the boxable wiki!
 This is only initial documentation for boxable project which will grow from basic FAQ to full-fledged documentation.
 
 # FAQ
-* [Creating text](https://github.com/dhorions/boxable/wiki/Documentation#text)
+* [Creating text outside of the table](https://github.com/dhorions/boxable/wiki/Documentation#text-outside-of-the-table)
 * [Creating simple table](https://github.com/dhorions/boxable/wiki/Documentation#table)
 * [Creating image](https://github.com/dhorions/boxable/wiki/Documentation#image)
 * [Choosing various table layout designs](https://github.com/dhorions/boxable/wiki/Documentation#various-table-layout-styles)
