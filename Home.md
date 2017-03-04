@@ -4,13 +4,13 @@ This is only initial documentation for boxable project which will grow from basi
 
 # FAQ
 * [Creating text outside of the table](https://github.com/dhorions/boxable/wiki#creating-textimagetable-with-boxable)
-* [Creating simple table](https://github.com/dhorions/boxable/wiki/Documentation#table)
-* [Creating image](https://github.com/dhorions/boxable/wiki/Documentation#image)
-* [Choosing various table layout designs](https://github.com/dhorions/boxable/wiki/Documentation#various-table-layout-styles)
-* [How to set A4 Landscape?](https://github.com/dhorions/boxable/wiki/Documentation#landscape-a4)
-* [How to set A4 Portrait?](https://github.com/dhorions/boxable/wiki/Documentation#portrait-a4)
-* [How to get table height dynamically?](https://github.com/dhorions/boxable/wiki/Documentation#how-to-get-table-height-dynamically)
-* [Retrieving current table page](https://github.com/dhorions/boxable/wiki/Documentation#retrieving-current-table-page)
+* [Creating simple table](https://github.com/dhorions/boxable/wiki#table)
+* [Creating image](https://github.com/dhorions/boxable/wiki/#image)
+* [Choosing various table layout designs](https://github.com/dhorions/boxable/wiki/#various-table-layout-styles)
+* [How to set A4 Landscape?](https://github.com/dhorions/boxable/wiki/#landscape-a4)
+* [How to set A4 Portrait?](https://github.com/dhorions/boxable/wiki/#portrait-a4)
+* [How to get table height dynamically?](https://github.com/dhorions/boxable/wiki/#how-to-get-table-height-dynamically)
+* [Retrieving current table page](https://github.com/dhorions/boxable/wiki/#retrieving-current-table-page)
 
 ## Creating text,image,table with boxable
 
