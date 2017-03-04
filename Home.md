@@ -22,7 +22,7 @@ PDDocument mainDocument = new PDDocument();
 PDPageContentStream contentStream = new PDPageContentStream(mainDocument, myPage);
 ```
 
-## Text
+## Text (outside of the table) 
 That is something that we always need. Now, how about random text in PDF document, i.e our document title
 
 ```java
