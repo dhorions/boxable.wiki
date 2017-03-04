@@ -3,7 +3,14 @@ Welcome to the boxable wiki!
 This is only initial documentation for boxable project which will grow from basic FAQ to full-fledged documentation.
 
 # FAQ
-* [read text](https://github.com/dhorions/boxable/wiki/Documentation#text)
+* [Creating text](https://github.com/dhorions/boxable/wiki/Documentation#text)
+* [Creating simple table](https://github.com/dhorions/boxable/wiki/Documentation#table)
+* [Creating image](https://github.com/dhorions/boxable/wiki/Documentation#image)
+* [Choosing various table layout designs](https://github.com/dhorions/boxable/wiki/Documentation#various-table-layout-styles)
+* [How to set A4 Landscape?](https://github.com/dhorions/boxable/wiki/Documentation#landscape-a4)
+* [How to set A4 Portrait?](https://github.com/dhorions/boxable/wiki/Documentation#portrait-a4)
+* [How to get table height dynamically?](https://github.com/dhorions/boxable/wiki/Documentation#how-to-get-table-height-dynamically)
+* 
 
 ## Creating text,image,table with boxable
 
