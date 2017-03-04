@@ -3,7 +3,7 @@ Welcome to the boxable wiki!
 This is only initial documentation for boxable project which will grow from basic FAQ to full-fledged documentation.
 
 # FAQ
-* [read text](https://github.com/dhorions/boxable/wiki/_new#text)
+* [read text](https://github.com/dhorions/boxable/wiki/Documentation#text)
 
 ## Creating text,image,table with boxable
 
