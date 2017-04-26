@@ -9,7 +9,7 @@ Welcome to the boxable wiki!
 * [How to set A4 Portrait?](https://github.com/dhorions/boxable/wiki/#portrait-a4)
 * [How to get table height dynamically?](https://github.com/dhorions/boxable/wiki/#how-to-get-table-height-dynamically)
 * [Retrieving current table page](https://github.com/dhorions/boxable/wiki/#retrieving-current-table-page)
-* [How to draw two tables with same y position?](https://github.com/dhorions/boxable/wiki/#rhow-to-get-two-tables-with-same-y-position)
+* [How to draw two tables with same y position?](https://github.com/dhorions/boxable/wiki/#how-to-get-two-tables-with-same-y-position)
 ## Creating text,image,table with boxable
 
 Okay, first things first. What we always need is our PDDocument and PDPage :
