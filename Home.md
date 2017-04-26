@@ -276,6 +276,8 @@ Let's say that we want two tables by each other (pay attention on `spaceBetweenT
                 [...]
                 table2.draw();
 ```
-Then we should get something like this [twoTables](file:///tmp/mozilla_hstimac0/twoTables.pdf)
+(Same principal is if you go with `DataTable` implementation)
 
+Then we should get something like this:
 
+![Two tables](https://s8.postimg.org/bmd4houlx/Bildschirmfoto_von_2017-04-26_15_13_35.png)
