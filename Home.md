@@ -9,7 +9,7 @@ Welcome to the boxable wiki!
 * [How to set A4 Portrait?](https://github.com/dhorions/boxable/wiki/#portrait-a4)
 * [How to get table height dynamically?](https://github.com/dhorions/boxable/wiki/#how-to-get-table-height-dynamically)
 * [Retrieving current table page](https://github.com/dhorions/boxable/wiki/#retrieving-current-table-page)
-
+* [How to draw two tables with same y position?](https://github.com/dhorions/boxable/wiki/#rhow-to-get-two-tables-with-same-y-position)
 ## Creating text,image,table with boxable
 
 Okay, first things first. What we always need is our PDDocument and PDPage :
@@ -251,3 +251,31 @@ if (table.getCurrentPage() != page) {
     cos = new PDPageContentStream(document, page, true, true);
 }
 ```
+
+## How to get two tables with same y position? 
+Let's say that we want two tables by each other (pay attention on `spaceBetweenTables` variable and x/y positioning of the tables!)
+```java
+                int startNewPageY = 700;
+		int bottomMargin = 100;
+		int leftMargin = 25;
+		PDPage currentPage = new PDPage();
+                int spaceBetweenTables = 50;
+	
+		// we want 2 tables so our table width is 50% of page width without left and right margin AND provided space between tables
+		float tableWidth = 0.5f * (currentPage.getMediaBox().getWidth() - (2 * leftMargin)- spaceBetweenTables);
+		PDDocument document = new PDDocument();
+		document.addPage(currentPage);
+
+		BaseTable table1 = new BaseTable(700, startNewPageY, bottomMargin, tableWidth, leftMargin, document,
+				currentPage, true, true);
+                [...]
+                table1.draw();
+                // pay attention where start x position for this table -> left margin + first table width + space between our tables
+		BaseTable table2 = new BaseTable(700, startNewPageY, bottomMargin, tableWidth, leftMargin + tableWidth + spaceBetweenTables, document,
+				currentPage, true, true);
+                [...]
+                table2.draw();
+```
+Then we should get something like this [twoTables](file:///tmp/mozilla_hstimac0/twoTables.pdf)
+
+
