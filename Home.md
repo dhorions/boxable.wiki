@@ -282,4 +282,4 @@ Then we should get something like this:
 
 ![Two tables](https://s8.postimg.org/bmd4houlx/Bildschirmfoto_von_2017-04-26_15_13_35.png)
 
-The same principle is for multiple tables where we need only adjust `tableWidth` variable and `BaseTable`'s argument that is responsible for x positioning. 
+The same principle is for multiple tables where we need only to adjust `tableWidth` variable and `BaseTable`'s argument that is responsible for x positioning. 
