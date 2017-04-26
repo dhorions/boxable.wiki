@@ -12,11 +12,13 @@ Welcome to the boxable wiki!
 
 ## Creating text,image,table with boxable
 
-Okay, first things first. What we always need is 
-
+Okay, first things first. What we always need is our PDDocument and PDPage :
 ```java
 PDPage myPage = new PDPage(PDRectangle.A4);
 PDDocument mainDocument = new PDDocument();
+```
+If we want to add something else in our PDF document except tables (i.e some text, image etc.) then we will need content stream:
+```java
 PDPageContentStream contentStream = new PDPageContentStream(mainDocument, myPage);
 ```
 
