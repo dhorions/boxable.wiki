@@ -225,8 +225,9 @@ PDPage page = new PDPage(PDRectange.A4);
 ## How to get table height dynamically?
 
 ```java
-float newYPosition = table.draw();
+float tableHeight = table.getHeaderAndDataHeight();
 ```
+IMPORTANT: Use this method witch caution! Method doesn't acknowledge possible page break !!
 
 How I can get current page if my table is on multiple pages?
 If table is displayed on multiple pages the current page can be obtained with table.getCurrentPage(). Something like :
