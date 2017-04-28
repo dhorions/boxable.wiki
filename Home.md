@@ -227,19 +227,7 @@ PDPage page = new PDPage(PDRectange.A4);
 ```java
 float tableHeight = table.getHeaderAndDataHeight();
 ```
-IMPORTANT: Use this method witch caution! Method doesn't acknowledge possible page break !!
-
-How I can get current page if my table is on multiple pages?
-If table is displayed on multiple pages the current page can be obtained with table.getCurrentPage(). Something like :
-```java
-[...]
-// did we change the page?
-if (table.getCurrentPage() != page) {
-    cos.close();
-    page = table.getCurrentPage();
-    cos = new PDPageContentStream(document, page, true, true);
-}
-```
+**IMPORTANT**: Use this method witch caution! Method doesn't acknowledge possible page break !!
 
 ## Retrieving current table page
 If table is displayed on multiple pages the *current page* can be obtained with `table.getCurrentPage()`.
