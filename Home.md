@@ -9,6 +9,7 @@ Welcome to the boxable wiki!
 * [How to set A4 Portrait?](https://github.com/dhorions/boxable/wiki/#portrait-a4)
 * [How to get table height dynamically?](https://github.com/dhorions/boxable/wiki/#how-to-get-table-height-dynamically)
 * [Retrieving current table page](https://github.com/dhorions/boxable/wiki/#retrieving-current-table-page)
+* [Retrieving current y position after multipage table](https://github.com/dhorions/boxable/wiki/#retrieving-current-y-position-after-multipage-table)
 * [How to draw two tables with same y position?](https://github.com/dhorions/boxable/wiki/#how-to-get-two-tables-with-same-y-position)
 ## Creating text,image,table with boxable
 
@@ -251,6 +252,14 @@ if (table.getCurrentPage() != page) {
     cos = new PDPageContentStream(document, page, true, true);
 }
 ```
+
+## Retrieving current y position after multipage table
+It's pretty straightforward as:
+```java
+yStart = table.draw();
+```
+This gives you yStart position exactly on the end of table so it would be better to secure more space for drawing another table,text,image with additional, let's say 50 --> `yStart = table.draw() - 50`;
+
 
 ## How to get two tables with same y position? 
 Let's say that we want two tables by each other (pay attention on `spaceBetweenTables` variable and x/y positioning of the tables!)
