@@ -75,7 +75,7 @@ What about simple table? Say no more:
 // y position is your coordinate of top left corner of the table
     float yPosition = 550;
 
-    BaseTable table = new BaseTable(550, yStartNewPage, bottomMargin, tableWidth, margin, mainDocument, myPage, true, drawContent);
+    BaseTable table = new BaseTable(yPosition, yStartNewPage, bottomMargin, tableWidth, margin, mainDocument, myPage, true, drawContent);
 
 
     Row<PDPage> headerRow = table.createRow(15f);
