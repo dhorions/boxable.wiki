@@ -10,6 +10,8 @@ Welcome to the boxable wiki!
 * [Retrieving current table page](https://github.com/dhorions/boxable/wiki/#retrieving-current-table-page)
 * [Retrieving current y position after multipage table](https://github.com/dhorions/boxable/wiki/#retrieving-current-y-position-after-multipage-table)
 * [How to draw two tables with same y position?](https://github.com/dhorions/boxable/wiki/#how-to-get-two-tables-with-same-y-position)
+* [How to make inner table?](https://github.com/dhorions/boxable/wiki/Home/_edit#making-inner-table)
+
 ## Creating text,image,table with boxable
 
 Okay, first things first. What we always need is our PDDocument and PDPage :
@@ -214,3 +216,19 @@ Then we should get something like this:
 ![Two tables](https://s8.postimg.org/bmd4houlx/Bildschirmfoto_von_2017-04-26_15_13_35.png)
 
 The same principle is for multiple tables where we need only to adjust `tableWidth` variable and `BaseTable`'s argument that is responsible for x positioning. 
+
+## Making inner table
+
+The best way to make inner table is using `TableCell` class with related HTML tags (`<table>, <tr>, <td>`)
+
+Something like (making 2x2 inner table):
+
+```java
+Cell<PDPage> cell = row.createTableCell((100 / 3f),"<table><tr><td>First row, first value</td><td>First row, second value</td></tr><tr><td>Second row, first value</td><td>Second row, second value</td></tr></table>",
+doc, page, yStart, topMargin, bottomMargin);
+```
+
+And that's it! You just created inner 2x2 table. If you want to see more please check `SampleTest10()` for more.
+
+Here is small PDF output from `SampleTest10()`
+![inner table](https://s14.postimg.org/47j3uzss1/Bildschirmfoto_von_2018-02-12_14-07-58.png)
