@@ -10,7 +10,7 @@ Welcome to the boxable wiki!
 * [Retrieving current table page](https://github.com/dhorions/boxable/wiki/#retrieving-current-table-page)
 * [Retrieving current y position after multipage table](https://github.com/dhorions/boxable/wiki/#retrieving-current-y-position-after-multipage-table)
 * [How to draw two tables with same y position?](https://github.com/dhorions/boxable/wiki/#how-to-get-two-tables-with-same-y-position)
-* [How to make inner table?](https://github.com/dhorions/boxable/wiki/Home/_edit#making-inner-table)
+* [How to make inner table?](https://github.com/dhorions/boxable/wiki/#making-inner-table)
 
 ## Creating text,image,table with boxable
 
