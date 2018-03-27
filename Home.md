@@ -209,7 +209,7 @@ Let's say that we want two tables by each other (pay attention on `spaceBetweenT
                 [...]
                 table2.draw();
 ```
-(Same principal is if you go with `DataTable` implementation)
+(Same principle is if you go with `DataTable` implementation)
 
 Then we should get something like this:
 
