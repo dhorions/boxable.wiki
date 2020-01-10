@@ -54,7 +54,7 @@ private float titleFontSize = 18;
 [...]
 private void drawPageTitle() throws IOException {
         // draw document title first
-        PDStreamUtils.write(cos, "Document title", titleFontSize, leftMargin, yPosition,
+        PDStreamUtils.write(cos, "Document title", font, titleFontSize, leftMargin, yPosition,
                 Color.BLACK);
 
         // drop Y position with default margin between vertical elements
