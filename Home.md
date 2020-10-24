@@ -30,8 +30,8 @@ That is something that we always need. Now, how about random text in PDF documen
 ```java
 contentStream.beginText();
 contentStream.setFont(PDType1Font.HELVETICA_BOLD, 22);
-contentStream.moveTextPositionByAmount(50, 700);
-contentStream.drawString("Document title");
+contentStream.newLineAtOffset(50, 700);
+contentStream.showText("Document title");
 contentStream.endText();
 ```
 Also it is pretty easy to write some text inside PDF Document with ``PDStreamUtils.write(final PDPageContentStream stream, final String text, final PDFont font, final float fontSize, final float x, final float y, final Color color)`` method where :
