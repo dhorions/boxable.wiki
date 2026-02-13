@@ -12,7 +12,7 @@ Boxable requires Java 8 or higher. The library is compiled with Java 17 but is c
 
 ### Is Boxable production-ready?
 
-Yes! Boxable is actively maintained and used in production applications. Version 1.8.2-RC1 is the current release candidate.
+Yes! Boxable is actively maintained and used in production applications. Version 1.8.2 is the current stable release.
 
 ## Installation and Setup
 
@@ -23,13 +23,13 @@ Yes! Boxable is actively maintained and used in production applications. Version
 <dependency>
     <groupId>com.github.dhorions</groupId>
     <artifactId>boxable</artifactId>
-    <version>1.8.2-RC1</version>
+    <version>1.8.2</version>
 </dependency>
 ```
 
 **Gradle:**
 ```gradle
-implementation 'com.github.dhorions:boxable:1.8.2-RC1'
+implementation 'com.github.dhorions:boxable:1.8.2'
 ```
 
 ### What dependencies does Boxable have?

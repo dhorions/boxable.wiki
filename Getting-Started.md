@@ -12,7 +12,7 @@ Add the following dependency to your `pom.xml`:
 <dependency>
     <groupId>com.github.dhorions</groupId>
     <artifactId>boxable</artifactId>
-    <version>1.8.2-RC1</version>
+    <version>1.8.2</version>
 </dependency>
 ```
 
@@ -21,7 +21,7 @@ Add the following dependency to your `pom.xml`:
 Add to your `build.gradle`:
 
 ```gradle
-implementation 'com.github.dhorions:boxable:1.8.2-RC1'
+implementation 'com.github.dhorions:boxable:1.8.2'
 ```
 
 ## Your First Table

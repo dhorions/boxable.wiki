@@ -25,7 +25,7 @@ Boxable is a high-level Java library built on top of Apache PDFBox that makes it
 <dependency>
     <groupId>com.github.dhorions</groupId>
     <artifactId>boxable</artifactId>
-    <version>1.8.2-RC1</version>
+    <version>1.8.2</version>
 </dependency>
 ```
 
